@@ -1,6 +1,10 @@
 import { Nav, NavLink } from "@/components/Nav";
 
-export const dynamic = "force-dynamic"; // forcing JS not to cache any of the admin pages
+/* forcing JS not to cache any of the admin pages. We don't want these to be cached 
+   because we want the most up-to-date and recent information. 
+   We're forcing every admin page to always be dynamically generated
+*/
+export const dynamic = "force-dynamic";
 
 export default function AdminLayout({
   children,

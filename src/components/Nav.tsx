@@ -12,7 +12,7 @@ export function Nav({ children }: { children: ReactNode }) {
   );
 }
 
-export function NavLink(props: Omit<ComponentProps<typeof Link>, "classname">) {
+export function NavLink(props: Omit<ComponentProps<typeof Link>, "className">) {
   const pathName = usePathname();
   return (
     <Link
